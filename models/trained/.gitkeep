@@ -1,0 +1,7 @@
+# Archivos placeholder para mantener estructura de directorios
+
+# models/trained/ - Modelos entrenados
+# Aquí van los modelos serializados listos para usar
+# Ejemplo: random_forest_model.pkl, xgboost_model.joblib
+
+# Estos archivos son generados durante el entrenamiento

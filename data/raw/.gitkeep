@@ -1,0 +1,7 @@
+# Archivos placeholder para mantener estructura de directorios
+
+# data/raw/ - Datos originales sin procesar
+# Aquí van los archivos CSV, JSON, Excel originales
+# Ejemplo: ventas_2023.csv, clientes.xlsx, productos.json
+
+# No modificar estos archivos - mantener siempre la versión original

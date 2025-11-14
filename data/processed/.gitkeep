@@ -1,0 +1,7 @@
+# Archivos placeholder para mantener estructura de directorios
+
+# data/processed/ - Datos procesados y limpios
+# Aquí van los datasets después de limpieza y transformación
+# Ejemplo: ventas_clean.csv, features_engineering.parquet
+
+# Estos archivos son generados por los scripts de procesamiento
