@@ -165,3 +165,7 @@ logs/
 # Temporary files
 temp/
 tmp/
+
+# --- Permitir archivos necesarios para inferencia en producción ---
+!models/modelo_final.joblib
+!data/processed/inferencia_df_transformado.csv
