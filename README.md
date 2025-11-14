@@ -109,10 +109,8 @@ streamlit run app/main.py
 
 ## Licencia
 
-Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
+Este proyecto está bajo la Licencia MIT.
 
 ## Contacto
 
-Tu Nombre - tu.email@ejemplo.com
-
-Link del Proyecto: [https://github.com/tu-usuario/ForeCastingVentas](https://github.com/tu-usuario/ForeCastingVentas)
+David Méndez - <dmendez1038@gmail.com>
